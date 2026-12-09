@@ -8,7 +8,7 @@ class Pair {
         node = n;
         weight = w;
 
-    }
+    } 
 }
 
 public class Main {
