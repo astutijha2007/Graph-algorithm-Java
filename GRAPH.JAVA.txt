@@ -1,7 +1,7 @@
                 
-import java.util.*;
+ import java.util.*;
 
-class Graph {
+ class Graph {
     int vertices;
     ArrayList<ArrayList<Integer>>  adj;
 
